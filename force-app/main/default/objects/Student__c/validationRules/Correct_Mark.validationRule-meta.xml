@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Correct_Mark</fullName>
+    <active>true</active>
+    <errorConditionFormula>Mark__c &lt;1 ||  Mark__c &gt;5</errorConditionFormula>
+    <errorDisplayField>Mark__c</errorDisplayField>
+    <errorMessage>Mark should be from 1 to 5</errorMessage>
+</ValidationRule>
